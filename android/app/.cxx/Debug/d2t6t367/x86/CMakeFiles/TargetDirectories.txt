@@ -1,0 +1,2 @@
+D:/Tuko/tuko/android/app/.cxx/Debug/d2t6t367/x86/CMakeFiles/edit_cache.dir
+D:/Tuko/tuko/android/app/.cxx/Debug/d2t6t367/x86/CMakeFiles/rebuild_cache.dir
